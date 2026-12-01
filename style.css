@@ -231,6 +231,8 @@ canvas {
 
     display: block;
 
+    touch-action: none;
+
 }
 
 
@@ -415,77 +417,4 @@ footer small {
 
     }
 
-}
-/* CREATOR BRANDING */
-
-.creator {
-    margin-top: 25px;
-    font-size: 11px !important;
-    letter-spacing: 3px;
-    color: #8295aa !important;
-}
-
-.creator strong {
-    color: #65e5ff;
-}
-
-
-/* CONTROL DESCRIPTION */
-
-.control-description {
-    color: #9ba9bd;
-    font-size: 12px;
-    margin-bottom: 25px;
-}
-
-
-/* CONTROL LABEL */
-
-.controls label {
-    display: block;
-    color: #65e5ff;
-    font-size: 13px;
-    margin-bottom: 10px;
-}
-
-
-/* GENERATE BUTTON */
-
-#generateButton {
-    width: 100%;
-    font-size: 13px;
-    letter-spacing: 1px;
-}
-
-
-/* NAVIGATION */
-
-.navbar {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    backdrop-filter: blur(15px);
-}
-/* Generate Button */
-#generateButton {
-    width: 100%;
-    padding: 15px;
-    margin-top: 20px;
-    border: none;
-    border-radius: 12px;
-    background: linear-gradient(135deg, #00d4ff, #7b61ff);
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-#generateButton:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 25px rgba(0, 212, 255, 0.35);
-}
-
-#generateButton:active {
-    transform: scale(0.97);
 }

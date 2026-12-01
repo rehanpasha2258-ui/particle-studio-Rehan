@@ -266,10 +266,10 @@ function animateParticles() {
 
 
 // ======================================
-// 9. TRACK MOUSE MOVEMENT
+// 9. MOUSE AND TOUCH INTERACTION
 // ======================================
 
-canvas.addEventListener("pointermove", function(event) {
+function updatePointer(event) {
 
     const rect = canvas.getBoundingClientRect();
 
@@ -281,23 +281,25 @@ canvas.addEventListener("pointermove", function(event) {
         (event.clientY - rect.top) *
         canvas.height / rect.height;
 
-});
+}
+
+// Mouse movement and finger movement
+canvas.addEventListener("pointerdown", updatePointer);
+
+canvas.addEventListener("pointermove", updatePointer);
 
 
 // ======================================
-// 10. RESET MOUSE POSITION
+// 10. RESET POINTER POSITION
 // ======================================
 
-canvas.addEventListener("pointerleave", function() {
+function resetPointer() {
 
     mouse.x = -1000;
     mouse.y = -1000;
 
-});
+}
 
-
-// ======================================
-// PROJECT INITIALIZED
-// ======================================
-
-console.log("Digital Particle Portrait is ready!");
+canvas.addEventListener("pointerleave", resetPointer);
+canvas.addEventListener("pointerup", resetPointer);
+canvas.addEventListener("pointercancel", resetPointer);
